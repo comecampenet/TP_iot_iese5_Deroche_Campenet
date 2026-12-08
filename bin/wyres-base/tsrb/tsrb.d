@@ -1,0 +1,54 @@
+/home/cc/github/campusiot/RIOT-wyres/tests/App/bin/wyres-base/tsrb/tsrb.o: \
+ /home/cc/github/RIOT-OS/RIOT/sys/tsrb/tsrb.c \
+ /home/cc/github/campusiot/RIOT-wyres/tests/App/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/cc/github/RIOT-OS/RIOT/core/lib/include/irq.h \
+ /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+ /home/cc/github/RIOT-OS/RIOT/cpu/stm32/include/cpu_conf.h \
+ /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+ /home/cc/github/RIOT-OS/RIOT/cpu/cortexm_common/include/cpu_conf_common.h \
+ /home/cc/github/RIOT-OS/RIOT/cpu/stm32/include/irqs/l1/stm32_irqs.h \
+ /home/cc/github/RIOT-OS/RIOT/build/pkg/stm32cmsis/l1/Include/stm32l1xx.h \
+ /home/cc/github/RIOT-OS/RIOT/build/pkg/stm32cmsis/l1/Include/stm32l151xc.h \
+ /home/cc/github/RIOT-OS/RIOT/build/pkg/cmsis/CMSIS/Core/Include/core_cm3.h \
+ /home/cc/github/RIOT-OS/RIOT/build/pkg/cmsis/CMSIS/Core/Include/cmsis_version.h \
+ /home/cc/github/RIOT-OS/RIOT/build/pkg/cmsis/CMSIS/Core/Include/cmsis_compiler.h \
+ /home/cc/github/RIOT-OS/RIOT/build/pkg/cmsis/CMSIS/Core/Include/cmsis_gcc.h \
+ /home/cc/github/RIOT-OS/RIOT/build/pkg/cmsis/CMSIS/Core/Include/mpu_armv7.h \
+ /home/cc/github/RIOT-OS/RIOT/build/pkg/stm32cmsis/l1/Include/system_stm32l1xx.h \
+ /home/cc/github/RIOT-OS/RIOT/cpu/cortexm_common/include/irq_arch.h \
+ /home/cc/github/RIOT-OS/RIOT/core/lib/include/kernel_defines.h \
+ /home/cc/github/RIOT-OS/RIOT/core/lib/include/modules.h \
+ /home/cc/github/RIOT-OS/RIOT/core/lib/include/riot_version.h \
+ /home/cc/github/RIOT-OS/RIOT/core/lib/include/compiler_hints.h \
+ /home/cc/github/RIOT-OS/RIOT/core/lib/include/assert.h \
+ /home/cc/github/RIOT-OS/RIOT/core/lib/include/container.h \
+ /usr/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+ /home/cc/github/RIOT-OS/RIOT/sys/include/debug_irq_disable.h \
+ /home/cc/github/RIOT-OS/RIOT/sys/include/tsrb.h \
+ /home/cc/github/RIOT-OS/RIOT/sys/include/turb.h
+/home/cc/github/campusiot/RIOT-wyres/tests/App/bin/wyres-base/riotbuild/riotbuild.h:
+/home/cc/github/RIOT-OS/RIOT/core/lib/include/irq.h:
+/usr/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h:
+/home/cc/github/RIOT-OS/RIOT/cpu/stm32/include/cpu_conf.h:
+/usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h:
+/home/cc/github/RIOT-OS/RIOT/cpu/cortexm_common/include/cpu_conf_common.h:
+/home/cc/github/RIOT-OS/RIOT/cpu/stm32/include/irqs/l1/stm32_irqs.h:
+/home/cc/github/RIOT-OS/RIOT/build/pkg/stm32cmsis/l1/Include/stm32l1xx.h:
+/home/cc/github/RIOT-OS/RIOT/build/pkg/stm32cmsis/l1/Include/stm32l151xc.h:
+/home/cc/github/RIOT-OS/RIOT/build/pkg/cmsis/CMSIS/Core/Include/core_cm3.h:
+/home/cc/github/RIOT-OS/RIOT/build/pkg/cmsis/CMSIS/Core/Include/cmsis_version.h:
+/home/cc/github/RIOT-OS/RIOT/build/pkg/cmsis/CMSIS/Core/Include/cmsis_compiler.h:
+/home/cc/github/RIOT-OS/RIOT/build/pkg/cmsis/CMSIS/Core/Include/cmsis_gcc.h:
+/home/cc/github/RIOT-OS/RIOT/build/pkg/cmsis/CMSIS/Core/Include/mpu_armv7.h:
+/home/cc/github/RIOT-OS/RIOT/build/pkg/stm32cmsis/l1/Include/system_stm32l1xx.h:
+/home/cc/github/RIOT-OS/RIOT/cpu/cortexm_common/include/irq_arch.h:
+/home/cc/github/RIOT-OS/RIOT/core/lib/include/kernel_defines.h:
+/home/cc/github/RIOT-OS/RIOT/core/lib/include/modules.h:
+/home/cc/github/RIOT-OS/RIOT/core/lib/include/riot_version.h:
+/home/cc/github/RIOT-OS/RIOT/core/lib/include/compiler_hints.h:
+/home/cc/github/RIOT-OS/RIOT/core/lib/include/assert.h:
+/home/cc/github/RIOT-OS/RIOT/core/lib/include/container.h:
+/usr/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h:
+/home/cc/github/RIOT-OS/RIOT/sys/include/debug_irq_disable.h:
+/home/cc/github/RIOT-OS/RIOT/sys/include/tsrb.h:
+/home/cc/github/RIOT-OS/RIOT/sys/include/turb.h:
